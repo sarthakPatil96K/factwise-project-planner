@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+# Runtime state and generated exports should not be committed.
+db/*
+!db/.gitkeep
+out/*
+!out/.gitkeep
